@@ -1,0 +1,65 @@
+.route button:disabled{opacity:.48;cursor:default;transform:none}
+.route button:disabled span{font-size:12px}
+.journey .forward[hidden]{display:none}
+.playing .nav .back{min-width:118px}
+.playing .action button:focus-visible{outline:4px solid #eecd44}
+.front{position:relative;container-type:inline-size}
+.eveCover{position:absolute;left:0;right:0;top:50%;transform:translateY(-72cqw);height:43cqw;background:linear-gradient(135deg,#123386,#092068 55%,#133691);color:#fff4cc;font:bold 9.7cqw/1.45 KaiTi,STKaiti,serif;display:grid;place-content:center;box-shadow:inset 0 0 20px #132766;text-shadow:2px 3px #111b57;clip-path:polygon(0 4%,10% 7%,22% 5%,41% 2%,59% 6%,90% 1%,100% 3%,100% 95%,76% 99%,50% 95%,25% 100%,0 96%)}
+.eveCover em{font:italic 5cqw Georgia;margin-bottom:3cqw;color:#ffd578}
+.lastGift .art{background-position:center 93%!important;background-size:123% auto!important}
+.seen:after{content:"✓";position:absolute;right:6px;top:7px;color:white;background:#275342;border-radius:50%;width:28px;height:28px}
+.photo{position:relative}
+body.treeNight:before{background:radial-gradient(ellipse at center,#123a57,#03122c);filter:none}
+.treeNight main{padding:52px 10px 22px}
+.treeNight header{top:8px}
+.treeNight main section{width:min(100%,500px)}
+.treeStage small{font:12px Georgia;letter-spacing:3px}
+.treeStage h2{font-size:clamp(22px,3.5svh,32px);margin:0 0 9px}
+.evergreen{background:url(eve.png) center/cover;aspect-ratio:4/5;position:relative;width:min(100%,47svh);min-width:min(300px,100%);margin:auto;isolation:isolate;border-radius:23px;box-shadow:0 0 0 1px #f3cf8750,0 10px 36px #0005;transition:filter 1s,box-shadow 1s;container-type:inline-size}
+.evergreen.lit{filter:saturate(1.22) brightness(1.12);box-shadow:0 0 32px #f5d47466}
+.hook,.flying,.piece span{display:grid;place-items:center;font:normal 24px/1 Georgia;border-radius:50%;color:#ffebac;width:clamp(38px,12cqw,55px);height:clamp(38px,12cqw,55px);padding:0;background:#08272277;border:1.5px dashed #ffedba}
+.hook,.flying{position:absolute;translate:-50% -50%;touch-action:manipulation}
+.hook.waiting{border:0;font-size:34px;background:none}
+.hook.filled,.piece span,.flying{border:2px solid #ffcf78;background:radial-gradient(circle at 27% 20%,#fff0c6,#df5647 36%,#962336 75%);box-shadow:0 3px 5px #05112780,inset 0 1px 4px #fff6}
+.hook.filled:before{content:"";position:absolute;width:9px;height:6px;top:-6px;background:#deb36b;border-radius:3px}
+.hook.star.filled,.hook.star.ready{color:#ffe38a;border:none;background:none;box-shadow:none;font-size:clamp(40px,15cqw,60px);text-shadow:0 0 10px orange,0 0 22px #ffb73f}
+.hook.ready,.dragging .hook:not(.filled,.waiting){background:#ffbc4233;outline:4px solid #ffe7a73b;animation:blinkReady 1.45s ease infinite alternate}
+.bulb{position:absolute;width:1.2cqw;height:1.2cqw;border-radius:50%;background:#ffa;opacity:.16}
+.bulb.on{box-shadow:0 0 6px 2px gold,0 0 16px 5px #ff852e;opacity:1;animation:blinkReady 1.35s infinite alternate}
+@keyframes blinkReady{to{filter:brightness(1.6);scale:1.14;opacity:.72}}
+.flying{position:fixed;z-index:40;pointer-events:none;width:54px;height:54px}
+#whisper{margin:10px auto 5px;padding:0 6px;min-height:3em;line-height:1.55;font-size:15px}
+#whisper b{font:italic 16px Georgia;color:#ffda93;margin-right:6px}
+.tray{display:flex;justify-content:space-evenly;max-width:420px;margin:auto;touch-action:none}
+.piece{padding:2px 0;font-size:12px;touch-action:none;user-select:none;display:grid;justify-items:center;gap:4px}
+.piece span{width:clamp(38px,11vw,49px);height:clamp(38px,11vw,49px)}
+.piece.chosen span{outline:3px solid #fff4bc;translate:0 -4px}
+.piece:disabled{opacity:.28;cursor:default}
+.tipStar{border:1px solid #edc786;color:#ffe4a0;border-radius:32px}
+.coupons{display:grid;gap:8px;padding:10px}
+.coupons button{border:1px dashed #a44b28;background:#fff1ce;border-radius:12px;color:#8d3323}
+.heart{border-radius:50%;padding:8px;line-height:1.3;position:relative}
+.heart.holding:after{content:"";height:5px;position:absolute;bottom:0;left:0;width:0;background:#ffd154;animation:wishBar 3s linear forwards}
+@keyframes wishBar{to{width:100%}}
+@media(max-aspect-ratio:3/4){.theatre .stage:not(.journey){width:min(100vw,56.25svh)}}
+@media(min-aspect-ratio:3/4){.theatre .stage:not(.journey){width:56.25svh}}
+@media(prefers-reduced-motion:reduce){.hook,.bulb{animation:none!important}}
+.front .eveCover{transform:translateY(-80cqw);height:51cqw;clip-path:none;letter-spacing:.06em;line-height:1.12;font-size:11.6cqw;background:radial-gradient(ellipse at 50% 0%,#143d93,#071a59 85%);mask-image:linear-gradient(transparent,black 6%,black 93%,transparent);box-shadow:none}
+.front .eveCover em{letter-spacing:.1em;font-size:4.5cqw;color:#ffe096}
+.front .eveCover:before,.front .eveCover:after{position:absolute;content:"✦";top:38%;left:11%;font:5cqw Georgia;color:gold}
+.front .eveCover:after{top:30%;left:84%}
+.hook.star.filled:before{display:none}
+.bulb.on{box-shadow:0 0 4px 1px #ffd751,0 0 10px 3px #ff8a22}
+.theatre .lastGift .art{background-position:center 87%!important;background-size:cover!important}
+.front .eveCover{transform:translateY(-89cqw);height:62cqw;mask-image:linear-gradient(black 91%,transparent);background:radial-gradient(ellipse at 50% 82%,#1e448b,#132655 78%);padding-top:5cqw}
+.eveCover em:after{content:"";position:absolute;inset:0;background:url(grain.svg);opacity:.2;pointer-events:none}
+.front .eveCover:before{top:43%}
+@media(max-height:670px){.treeNight main{padding-top:38px}.treeStage h2{font-size:20px}.treeNight .evergreen{min-width:0}.treeNight .hook{font-size:19px}.treeNight header span{display:none}.treeNight header{left:auto}}
+.front .eveCover{transform:translateY(-90cqw);height:63cqw}
+.eveCover em:before{content:"";position:absolute;left:0;top:0;width:100%;height:13cqw;background:radial-gradient(circle at 9% 24%,#fff9d3 0 1.25%,#ffd256 1.5%,transparent 4%),radial-gradient(circle at 25% 56%,#fff9d3 0 1.3%,#ffd256 1.6%,transparent 4%),radial-gradient(circle at 50% 70%,#fff9d3 0 1.4%,#ffd256 1.7%,transparent 4%),radial-gradient(circle at 75% 56%,#fff9d3 0 1.3%,#ffd256 1.6%,transparent 4%),radial-gradient(circle at 91% 24%,#fff9d3 0 1.25%,#ffd256 1.5%,transparent 4%),radial-gradient(ellipse 52% 103% at 50% -34%,transparent 98%,#d5a46b 99% 100%,transparent 101%)}
+.front{padding:0}
+.hook.ready,.dragging .hook:not(.filled,.waiting){animation:hookGlow 1.2s ease-in-out infinite alternate}
+@keyframes hookGlow{to{box-shadow:0 0 14px #ffd25b;background:#ffdf7355}}
+.theatre .lastGift .art{background-size:100% auto!important;background-position:center bottom!important;animation:none!important;transform:none!important}
+.lastGift .view:before{content:"平安夜快乐 ♡";display:grid;align-content:center;position:absolute;inset:0 0 auto;z-index:1;background:linear-gradient(#142b69 80%,transparent);height:19%;color:#ffe8b0;font-size:clamp(20px,3svh,26px)}
+.lastGift .view{height:min(66svh,135vw)!important}

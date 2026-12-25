@@ -1,0 +1,65 @@
+.journey{display:flex;flex-direction:column;justify-content:center;background:#fff4da;user-select:none;isolation:isolate}
+.stage.leaving{position:absolute;top:0;left:50%;translate:-50% 0;pointer-events:none;z-index:2;box-shadow:none}
+.theatre header{right:max(12px,calc(50vw - 30svh + 12px));top:10px}
+.theatre #music{background:#254f46;border:2px solid #f9e9be;width:40px;height:40px}
+.journey .topbar{height:60px;flex:none;display:flex;align-items:center;gap:12px;justify-content:space-between;padding:0 68px 0 14px}
+.topbar .menu{color:#fef3cf;background:#245d4e;line-height:1.25;font-size:16px;letter-spacing:1px;padding:10px 15px;box-shadow:0 2px #153f37;border-radius:13px 6px 12px 5px}
+.topbar span{font:italic 16px Georgia;color:#996244}
+.view{position:relative;flex:none;width:100%;height:min(56svh,100vw);max-height:100vw;overflow:hidden;cursor:pointer;touch-action:pan-y;background:#f1debc;isolation:isolate}
+.journey .art{animation:none;position:absolute;inset:0;height:100%!important;aspect-ratio:auto}
+.journey .portrait{height:min(63svh,140vw);max-height:none}
+.view.keepsake{transform:rotate(-3deg) scale(.87);border:9px solid white;border-bottom:34px solid white;box-shadow:0 6px 22px #573a2a50;overflow:visible}
+.view.keepsake .art{overflow:hidden;animation:none!important;transform:none!important}
+.view.keepsake:after{line-height:28px}
+.dialogue{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:14px 12px max(18px,env(safe-area-inset-bottom));gap:clamp(10px,2svh,20px);background:repeating-linear-gradient(0deg,#bc793011 0 1px,transparent 1px 34px),#fff4da}
+.dialogue:before{content:'';position:absolute;left:0;right:0;height:15px;bottom:calc(100% - 2px);background:#fff4da;clip-path:polygon(0 5%,8% 34%,15% 22%,24% 50%,33% 24%,50% 42%,67% 15%,78% 44%,86% 20%,96% 39%,100% 18%,100% 100%,0 100%)}
+.copy{font-size:clamp(16px,min(4.9vw,2.7svh),24px);font-weight:500;line-height:1.72;text-wrap:balance;color:#583026;max-width:100%}
+.hint{font-size:14px;color:#8d654c;line-height:1.5;letter-spacing:.04em}
+.journey .nav{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;line-height:1.35}
+.nav button{min-height:46px;padding:10px 17px;font-size:clamp(15px,2.1svh,19px);border-radius:30px}
+.nav .back{color:#805039;border:1px solid #c89f77;flex:none}
+.nav .forward{color:#fff9df;background:#b13931;box-shadow:0 3px #792719,inset 0 0 0 2px #e5a574;min-width:52%;font-weight:bold}
+.nav .forward:after{content:' ›';padding-left:5px}
+.journey:after{content:'';position:absolute;bottom:0;left:0;height:4px;background:#c05640;width:var(--percent)}
+.playing .hint{color:#195341;background:#dfe9c8;border-radius:18px;padding:4px 15px;font-weight:bold}
+.playing .forward{background:none;box-shadow:none;color:#78422d;text-decoration:underline;text-underline-offset:4px;min-width:auto}
+.action{position:absolute;inset:0;pointer-events:none;display:flex;align-items:flex-end;justify-content:center;gap:16px;padding-bottom:8%;z-index:2}
+.action button,.rail{pointer-events:auto;border-radius:28px;box-shadow:0 4px 14px #37241366,inset 0 0 0 2px #ffdf9a;background:#aa3029;color:#fffbe8;font-size:17px;font-weight:bold;padding:8px 19px;line-height:1.6;min-height:46px}
+.action button.hot{position:absolute;translate:-50% -50%;white-space:nowrap;padding-inline:12px;animation:halo 2.2s infinite}
+.hot span{color:#ffdc70;margin-right:5px}
+@keyframes halo{50%{box-shadow:0 0 0 7px #fff3,0 6px 15px #67251060,inset 0 0 0 2px #ffdf9a}}
+.rail{width:79%;position:relative;display:flex;align-items:center;justify-content:space-between;color:#78422e;background:linear-gradient(90deg,#ffcd87 var(--fill,0%),#fff4db var(--fill,0%));padding:5px 10px 5px 5px;touch-action:none}
+.rail button{z-index:1;touch-action:none;box-shadow:none;width:49px;font-size:25px;padding:4px;cursor:grab}
+.rail b{font-size:27px}
+.rail span{font-size:15px;color:#98603e}
+.action .dish{border-radius:50%;width:66px;height:66px;font-size:27px;padding:0;background:#efc186;color:#683414;border:4px solid white}
+.dish:disabled{color:#f3ac25;background:white}
+.expose{background:white;animation:shutter .35s forwards}
+@keyframes shutter{to{opacity:0}}
+.glint,.spark,.grain,.steam{position:absolute;pointer-events:none}
+.glint{width:4px;height:4px;background:#fffad2;border-radius:50%;box-shadow:0 0 7px 3px #ffee81;animation:twinkle 3s both infinite}
+@keyframes twinkle{0%,80%,100%{opacity:0;scale:.3}40%{opacity:.9;scale:1}}
+.spark{font-size:24px;text-shadow:0 1px 2px #9a413755;z-index:3}
+.grain{left:49%;top:54%;width:10px;height:9px;background:radial-gradient(ellipse 2px 1px at 68% 58%,#98552c 60%,transparent 90%),radial-gradient(circle at 32% 29%,#fff2bf,#ebbd68 68%,#be7e3e);border-radius:50%;box-shadow:0 1px 1px #744318}
+.steam{width:18%;display:flex;gap:10%;height:15%;translate:-50% -70%;filter:blur(2px)}
+.steam b{width:25%;height:90%;border-left:5px solid #fff9e7;border-radius:50%;animation:warm 3s infinite;opacity:0}
+.steam b:nth-child(2){animation-delay:-1.8s}.steam b:last-child{animation-delay:-.8s}
+@keyframes warm{0%{translate:0 35%}40%{opacity:.8}100%{opacity:0;translate:10px -45%;scale:1.5}}
+.route{display:grid;gap:4px;text-align:left}.route h2{text-align:center;font:25px KaiTi,serif}
+.route button{display:flex;align-items:center;gap:8px;border-radius:12px;font-size:15px;line-height:1.4;padding:10px 14px}
+.route b{width:5em;color:#ad4132}.route button span{margin-left:auto}.route .current{background:#f7e2be}
+.tree button:not(.lit){border:1px dashed #f7d896;border-radius:50%;background:#fff2;filter:none}
+.tree .lit{border:1px solid transparent}
+@media(max-aspect-ratio:3/4){.theatre header{right:12px}.journey .view{height:min(100vw,57svh)}.journey .portrait{height:min(140vw,62svh)}}
+@media(min-aspect-ratio:3/4){.stage.journey{width:60svh}.journey .view{height:60svh}.journey .portrait{height:63svh}}
+@media(max-height:730px){.journey .view{height:min(100vw,54svh)}.dialogue{gap:7px;padding:10px}.copy{font-size:16px;line-height:1.45}.hint{font-size:13px}.nav button{padding:7px 12px;min-height:40px}.topbar .menu{font-size:14px}}
+@media(max-height:560px){.stage.journey{width:min(100vw,600px);overflow:auto;justify-content:flex-start}.journey .view{height:55svh;width:55svh;align-self:center}.theatre header{right:10px}.journey .portrait{width:42svh}.dialogue{overflow:visible}}
+@media(prefers-reduced-motion:reduce){.stage *,.heart,#snow i{animation:none!important}}
+.action .mist{position:absolute;inset:12% 4% 45% 53%;border-radius:5px;touch-action:none;backdrop-filter:blur(5px);background:linear-gradient(130deg,#ccdee89c,#fff8);border:2px dashed white;box-shadow:none;color:#563323;text-shadow:0 1px #fff;transition:opacity .16s}
+.view .sleepy{left:14%;top:30%;font-size:28px;color:#6f4532}
+.nav .forward{font-size:clamp(14px,min(4vw,2.1svh),18px);padding-inline:13px;text-wrap:balance}
+.nav .forward:after{content:none}
+.nav .back{padding-inline:12px}
+@media(min-aspect-ratio:3/4) and (max-height:700px){.journey .nav button{font-size:14px}}
+@media(max-width:355px){.topbar .menu{font-size:13px}.topbar span{font-size:13px}.journey .nav button{font-size:14px}.copy{font-size:16px}}
+

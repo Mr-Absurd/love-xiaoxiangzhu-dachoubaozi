@@ -1,0 +1,47 @@
+#lyrics.lyrics-sheet{
+ width:min(92vw,560px);
+ max-width:none;
+ max-height:min(90svh,860px);
+ padding:0;
+ border:1px solid #e6c591;
+ border-radius:22px;
+ background:#fff6e4;
+ color:#5d3a30;
+ box-shadow:0 30px 90px #020b24bb,0 0 0 5px #ffe9b52e;
+ overflow:hidden;
+ text-align:center;
+}
+#lyrics.lyrics-sheet[open]{display:flex;flex-direction:column;animation:lyricsIn .32s cubic-bezier(.2,.8,.25,1) both}
+#lyrics.lyrics-sheet::backdrop{background:radial-gradient(circle at 50% 20%,#153370c9,#030c1fe8 75%);backdrop-filter:blur(5px)}
+.lyrics-head{flex:none;position:relative;padding:22px 62px 18px;background:linear-gradient(135deg,#17386f,#0d2451 60%,#17386f);color:#ffedc4;text-align:center;border-bottom:1px solid #eac98444}
+.lyrics-head small{display:block;font:italic 12px/1 Georgia,serif;letter-spacing:.28em;color:#eecb86;opacity:.9}
+.lyrics-head h2{margin:9px 0 2px;font:500 clamp(30px,7vw,42px)/1.1 Georgia,"Times New Roman",serif;letter-spacing:.04em;color:#fff2d0;text-shadow:0 2px 12px #061a4f}
+.lyrics-head p{margin:6px 0 0;font:13px/1.5 "Microsoft YaHei",sans-serif;letter-spacing:.08em;color:#d9c39a}
+.lyrics-close{position:absolute;right:14px;top:14px;width:38px;height:38px;border-radius:50%;border:1px solid #ffe2a766;background:#ffffff14;color:#ffedc4;font:20px/1 Georgia,serif;padding:0;display:grid;place-items:center;cursor:pointer}
+.lyrics-close:hover{background:#ffffff25;filter:none;transform:rotate(90deg)}
+.lyrics-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px clamp(18px,5vw,38px) 14px;background:repeating-linear-gradient(0deg,#ad69320e 0 1px,transparent 1px 33px),#fff6e4;scrollbar-width:thin;scrollbar-color:#c9a77c transparent}
+.lyrics-body::-webkit-scrollbar{width:7px}
+.lyrics-body::-webkit-scrollbar-thumb{background:#c7a179;border-radius:10px}
+.lyrics-body:focus{outline:none}
+.lyrics-stanza{padding:20px 0 18px;border-bottom:1px dashed #d5ad7f99}
+.lyrics-stanza:last-of-type{border-bottom:0}
+.lyrics-stanza p{margin:0 auto}
+.lyrics-stanza .en{font:italic 400 clamp(17px,4.6vw,20px)/1.4 Georgia,"Times New Roman",serif;color:#8a3a30;letter-spacing:.015em;max-width:30em}
+.lyrics-stanza .zh{font:400 clamp(13px,3.7vw,15px)/1.75 "Microsoft YaHei",PingFang SC,SimSun,sans-serif;color:#755447;margin:2px auto 12px;letter-spacing:.04em}
+.lyrics-stanza p:last-child{margin-bottom:0}
+.lyrics-fr{max-width:30em;margin:0 auto;padding:18px 0 4px;border-top:1px dashed #d5ad7f99;font:italic 400 clamp(17px,4.7vw,21px)/1.55 Georgia,"Times New Roman",serif;color:#8b5a48;letter-spacing:.02em;user-select:text}
+.lyrics-foot{flex:none;padding:11px 14px 14px;background:#fff0d8;border-top:1px solid #e5c99d;color:#8b6750;font:12px/1.5 "Microsoft YaHei",sans-serif;letter-spacing:.06em}
+.lyrics-foot b{color:#a53a31;font-weight:500}
+.lyrics-egg{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;max-height:0;padding:0 12px;overflow:hidden;opacity:0;transform:translateY(8px);transition:max-height .9s cubic-bezier(.25,.8,.3,1),opacity .9s ease,transform .9s ease,padding .9s ease,border-color .9s ease;position:relative;pointer-events:none;background:#fff0d8;border-top:1px solid transparent}
+.lyrics-egg:before{content:"✦";font:15px/1 Georgia,serif;color:#c99743;margin-bottom:8px;text-shadow:0 0 12px #f8cd73}
+.lyrics-egg p{margin:0;font:500 clamp(19px,5.6vw,25px)/1.45 KaiTi,STKaiti,"Kaiti SC",serif;color:#a43630;letter-spacing:.06em;white-space:nowrap;text-shadow:0 1px 0 #fff8e6,0 0 22px #e9b45366}
+.lyrics-sheet.egg-found .lyrics-egg{max-height:120px;padding:10px 12px 12px;opacity:1;transform:none;border-top-color:#e5c99d}
+.lyrics-sheet.egg-found .lyrics-egg:before{animation:eggStar 2.4s ease-in-out infinite}
+#music.on{animation:musicBeat 1.8s ease-in-out infinite}
+body.lyrics-open{overflow:hidden}
+@keyframes lyricsIn{from{opacity:0;transform:translateY(18px) scale(.975)}to{opacity:1;transform:none}}
+@keyframes musicBeat{0%,100%{box-shadow:0 0 0 0 #ffe2a300}45%{box-shadow:0 0 0 5px #ffe2a626}}
+@keyframes eggStar{0%,100%{opacity:.55;transform:scale(.9) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(18deg)}}
+@media(max-width:480px){#lyrics.lyrics-sheet{width:94vw;max-height:90svh;border-radius:18px}.lyrics-head{padding:20px 54px 15px}.lyrics-body{padding:2px 18px 10px}.lyrics-stanza{padding:17px 0 15px}.lyrics-stanza .zh{margin-bottom:10px}.lyrics-close{right:10px;top:11px;width:36px;height:36px}}
+@media(max-height:560px){#lyrics.lyrics-sheet{max-height:94svh}.lyrics-head{padding:12px 54px 10px}.lyrics-head h2{margin:4px 0 0}.lyrics-head p{margin:2px 0 0}.lyrics-body{padding-top:0}.lyrics-stanza{padding:14px 0}.lyrics-foot{padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){#lyrics.lyrics-sheet[open],#music.on,.lyrics-sheet.egg-found .lyrics-egg:before{animation:none}.lyrics-egg{transition:none}}
